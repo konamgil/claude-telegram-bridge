@@ -1,0 +1,18 @@
+{
+  "name": "claude-telegram-bridge",
+  "version": "0.1.0",
+  "description": "MCP proxy that enables real-time Telegram messaging in Claude Code by converting channel notifications to elicitations",
+  "license": "MIT",
+  "type": "module",
+  "bin": "./channel-proxy.ts",
+  "scripts": {
+    "start": "bun channel-proxy.ts"
+  },
+  "keywords": [
+    "claude-code",
+    "telegram",
+    "mcp",
+    "elicitation",
+    "channel-proxy"
+  ]
+}
